@@ -1,5 +1,3 @@
-# CUDA_for_2D_filters
-Project of Advanced Computer Architecture
 # GPU-Accelerated Image Filtering with CUDA
 
 A CUDA implementation of 2D convolution-based image filtering (Gaussian blur, Laplacian edge detection, Sobel edge detection), comparing a sequential CPU baseline against three GPU execution strategies: naive, shared-memory tiled, and region-segmented (core/border split).
