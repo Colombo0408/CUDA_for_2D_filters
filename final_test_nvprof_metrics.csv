@@ -1,0 +1,42 @@
+==14564== NVPROF is profiling process 14564, command: x64\Release\CudaRuntime2.exe pentagono_2048.pgm gaussian out_cpu.pgm out_naive.pgm out_shared.pgm out_seg.pgm
+==14564== Some kernel(s) will be replayed on device 0 in order to collect all events/metrics.
+==14564== Profiling application: x64\Release\CudaRuntime2.exe pentagono_2048.pgm gaussian out_cpu.pgm out_naive.pgm out_shared.pgm out_seg.pgm
+==14564== Profiling result:
+==14564== Metric result:
+"Device","Kernel","Invocations","Metric Name","Metric Description","Min","Max","Avg"
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"gld_efficiency","Global Memory Load Efficiency",35.804372%,35.804372%,35.804372%
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"gst_efficiency","Global Memory Store Efficiency",32.321356%,32.321356%,32.321356%
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"dram_read_throughput","Device Memory Read Throughput",2.438738GB/s,2.438738GB/s,2.438738GB/s
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"dram_write_throughput","Device Memory Write Throughput",2.434906GB/s,2.434906GB/s,2.434906GB/s
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"achieved_occupancy","Achieved Occupancy",0.933071,0.933071,0.933071
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"shared_efficiency","Shared Memory Efficiency",0.000000%,0.000000%,0.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"branch_efficiency","Branch Efficiency",100.000000%,100.000000%,100.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"warp_execution_efficiency","Warp Execution Efficiency",99.815687%,99.815687%,99.815687%
+"GeForce GTX 1050 (0)","applyFilterGPU_core(unsigned char*, unsigned char*, int, int, int, int)",1,"sm_efficiency","Multiprocessor Activity",99.873044%,99.873044%,99.873044%
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"gld_efficiency","Global Memory Load Efficiency",20.909686%,20.909686%,20.909686%
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"gst_efficiency","Global Memory Store Efficiency",50.000000%,50.000000%,50.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"dram_read_throughput","Device Memory Read Throughput",2.126913GB/s,2.126913GB/s,2.126913GB/s
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"dram_write_throughput","Device Memory Write Throughput",2.128309GB/s,2.128309GB/s,2.128309GB/s
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"achieved_occupancy","Achieved Occupancy",0.955210,0.955210,0.955210
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"shared_efficiency","Shared Memory Efficiency",24.147727%,24.147727%,24.147727%
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"branch_efficiency","Branch Efficiency",97.899160%,97.899160%,97.899160%
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"warp_execution_efficiency","Warp Execution Efficiency",96.604548%,96.604548%,96.604548%
+"GeForce GTX 1050 (0)","applyFilterGPU_shared(unsigned char*, unsigned char*, int, int, int, int)",1,"sm_efficiency","Multiprocessor Activity",99.862209%,99.862209%,99.862209%
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"gld_efficiency","Global Memory Load Efficiency",35.853419%,35.853419%,35.853419%
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"gst_efficiency","Global Memory Store Efficiency",50.000000%,50.000000%,50.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"dram_read_throughput","Device Memory Read Throughput",1.817660GB/s,1.817660GB/s,1.817660GB/s
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"dram_write_throughput","Device Memory Write Throughput",1.826069GB/s,1.826069GB/s,1.826069GB/s
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"achieved_occupancy","Achieved Occupancy",0.921327,0.921327,0.921327
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"shared_efficiency","Shared Memory Efficiency",0.000000%,0.000000%,0.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"branch_efficiency","Branch Efficiency",100.000000%,100.000000%,100.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"warp_execution_efficiency","Warp Execution Efficiency",100.000000%,100.000000%,100.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_naive(unsigned char*, unsigned char*, int, int, int, int)",1,"sm_efficiency","Multiprocessor Activity",99.889002%,99.889002%,99.889002%
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"gld_efficiency","Global Memory Load Efficiency",5.000000%,35.853419%,20.426710%
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"gst_efficiency","Global Memory Store Efficiency",6.250000%,50.000000%,28.125000%
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"dram_read_throughput","Device Memory Read Throughput",0.000000B/s,3.848715GB/s,1.513698GB/s
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"dram_write_throughput","Device Memory Write Throughput",0.000000B/s,13.400605GB/s,5.206945GB/s
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"achieved_occupancy","Achieved Occupancy",0.192066,0.868782,0.530867
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"shared_efficiency","Shared Memory Efficiency",0.000000%,0.000000%,0.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"branch_efficiency","Branch Efficiency",100.000000%,100.000000%,100.000000%
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"warp_execution_efficiency","Warp Execution Efficiency",15.172744%,100.000000%,57.586372%
+"GeForce GTX 1050 (0)","applyFilterGPU_border(unsigned char*, unsigned char*, int, int, int, int, int, int, int, int)",4,"sm_efficiency","Multiprocessor Activity",72.082479%,88.513629%,81.931911%
