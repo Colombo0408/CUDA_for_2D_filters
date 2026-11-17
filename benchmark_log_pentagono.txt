@@ -1,0 +1,814 @@
+============================================================ 
+ Benchmark suite - immagine: pentagono.png - 10 run per test 
+ Data/ora: 17/09/2026 17:19:27,38 
+============================================================ 
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 1/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064285 s
+GPU naive:               0.000673 s  (95.52x, maxdiff=1)
+GPU shared:              0.000597 s  (107.63x, maxdiff=1)
+GPU region-segmented:    0.000664 s  (96.83x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 2/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.074165 s
+GPU naive:               0.000664 s  (111.69x, maxdiff=1)
+GPU shared:              0.000595 s  (124.67x, maxdiff=1)
+GPU region-segmented:    0.000644 s  (115.20x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 3/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064897 s
+GPU naive:               0.000641 s  (101.29x, maxdiff=1)
+GPU shared:              0.000570 s  (113.87x, maxdiff=1)
+GPU region-segmented:    0.000638 s  (101.72x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 4/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.065420 s
+GPU naive:               0.000640 s  (102.15x, maxdiff=1)
+GPU shared:              0.000569 s  (114.93x, maxdiff=1)
+GPU region-segmented:    0.000652 s  (100.35x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 5/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.065230 s
+GPU naive:               0.000640 s  (101.92x, maxdiff=1)
+GPU shared:              0.000569 s  (114.56x, maxdiff=1)
+GPU region-segmented:    0.000638 s  (102.21x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 6/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.065142 s
+GPU naive:               0.000669 s  (97.31x, maxdiff=1)
+GPU shared:              0.000592 s  (110.06x, maxdiff=1)
+GPU region-segmented:    0.000664 s  (98.16x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 7/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064437 s
+GPU naive:               0.000640 s  (100.68x, maxdiff=1)
+GPU shared:              0.000568 s  (113.37x, maxdiff=1)
+GPU region-segmented:    0.000646 s  (99.79x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 8/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.065696 s
+GPU naive:               0.000640 s  (102.67x, maxdiff=1)
+GPU shared:              0.000569 s  (115.54x, maxdiff=1)
+GPU region-segmented:    0.000637 s  (103.18x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 9/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.065369 s
+GPU naive:               0.000640 s  (102.20x, maxdiff=1)
+GPU shared:              0.000569 s  (114.82x, maxdiff=1)
+GPU region-segmented:    0.000644 s  (101.44x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 1 gaussian native-res - run 10/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064354 s
+GPU naive:               0.000640 s  (100.49x, maxdiff=1)
+GPU shared:              0.000570 s  (112.94x, maxdiff=1)
+GPU region-segmented:    0.000637 s  (101.00x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 1/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023084 s
+GPU naive:               0.000329 s  (70.08x, maxdiff=0)
+GPU shared:              0.000319 s  (72.41x, maxdiff=0)
+GPU region-segmented:    0.000322 s  (71.78x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 2/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.022892 s
+GPU naive:               0.000332 s  (68.97x, maxdiff=0)
+GPU shared:              0.000323 s  (70.81x, maxdiff=0)
+GPU region-segmented:    0.000341 s  (67.11x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 3/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023288 s
+GPU naive:               0.000330 s  (70.66x, maxdiff=0)
+GPU shared:              0.000320 s  (72.75x, maxdiff=0)
+GPU region-segmented:    0.000322 s  (72.21x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 4/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023701 s
+GPU naive:               0.000330 s  (71.73x, maxdiff=0)
+GPU shared:              0.000320 s  (74.02x, maxdiff=0)
+GPU region-segmented:    0.000325 s  (73.02x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 5/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023814 s
+GPU naive:               0.000332 s  (71.82x, maxdiff=0)
+GPU shared:              0.000329 s  (72.36x, maxdiff=0)
+GPU region-segmented:    0.000336 s  (70.81x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 6/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023442 s
+GPU naive:               0.000331 s  (70.80x, maxdiff=0)
+GPU shared:              0.000320 s  (73.33x, maxdiff=0)
+GPU region-segmented:    0.000326 s  (72.00x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 7/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023196 s
+GPU naive:               0.000329 s  (70.44x, maxdiff=0)
+GPU shared:              0.000319 s  (72.65x, maxdiff=0)
+GPU region-segmented:    0.000323 s  (71.90x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 8/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.024696 s
+GPU naive:               0.000330 s  (74.79x, maxdiff=0)
+GPU shared:              0.000319 s  (77.52x, maxdiff=0)
+GPU region-segmented:    0.000322 s  (76.58x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 9/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023311 s
+GPU naive:               0.000330 s  (70.55x, maxdiff=0)
+GPU shared:              0.000319 s  (73.07x, maxdiff=0)
+GPU region-segmented:    0.000323 s  (72.19x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 2 laplacian native-res - run 10/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023155 s
+GPU naive:               0.000331 s  (70.06x, maxdiff=0)
+GPU shared:              0.000326 s  (71.09x, maxdiff=0)
+GPU region-segmented:    0.000322 s  (71.84x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 1/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024915 s
+GPU naive:               0.000363 s  (68.64x, maxdiff=0)
+GPU shared:              0.000350 s  (71.23x, maxdiff=0)
+GPU region-segmented:    0.000349 s  (71.31x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 2/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.025103 s
+GPU naive:               0.000359 s  (69.94x, maxdiff=0)
+GPU shared:              0.000351 s  (71.60x, maxdiff=0)
+GPU region-segmented:    0.000351 s  (71.50x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 3/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.026813 s
+GPU naive:               0.000359 s  (74.77x, maxdiff=0)
+GPU shared:              0.000387 s  (69.19x, maxdiff=0)
+GPU region-segmented:    0.000389 s  (69.02x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 4/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.025123 s
+GPU naive:               0.000358 s  (70.12x, maxdiff=0)
+GPU shared:              0.000350 s  (71.80x, maxdiff=0)
+GPU region-segmented:    0.000350 s  (71.80x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 5/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024724 s
+GPU naive:               0.000358 s  (69.02x, maxdiff=0)
+GPU shared:              0.000350 s  (70.64x, maxdiff=0)
+GPU region-segmented:    0.000353 s  (70.08x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 6/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024823 s
+GPU naive:               0.000370 s  (67.14x, maxdiff=0)
+GPU shared:              0.000355 s  (69.86x, maxdiff=0)
+GPU region-segmented:    0.000356 s  (69.75x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 7/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024980 s
+GPU naive:               0.000359 s  (69.56x, maxdiff=0)
+GPU shared:              0.000350 s  (71.39x, maxdiff=0)
+GPU region-segmented:    0.000350 s  (71.45x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 8/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.025136 s
+GPU naive:               0.000402 s  (62.53x, maxdiff=0)
+GPU shared:              0.000388 s  (64.75x, maxdiff=0)
+GPU region-segmented:    0.000391 s  (64.30x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 9/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024607 s
+GPU naive:               0.000358 s  (68.64x, maxdiff=0)
+GPU shared:              0.000350 s  (70.37x, maxdiff=0)
+GPU region-segmented:    0.000350 s  (70.39x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 3 sobel native-res - run 10/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024635 s
+GPU naive:               0.000359 s  (68.68x, maxdiff=0)
+GPU shared:              0.000352 s  (70.07x, maxdiff=0)
+GPU region-segmented:    0.000378 s  (65.24x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 1/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064866 s
+GPU naive:               0.000641 s  (101.23x, maxdiff=1)
+GPU shared:              0.000570 s  (113.78x, maxdiff=1)
+GPU region-segmented:    0.000638 s  (101.66x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 2/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.065260 s
+GPU naive:               0.000640 s  (101.97x, maxdiff=1)
+GPU shared:              0.000570 s  (114.59x, maxdiff=1)
+GPU region-segmented:    0.000638 s  (102.35x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 3/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064280 s
+GPU naive:               0.000684 s  (94.00x, maxdiff=1)
+GPU shared:              0.000604 s  (106.35x, maxdiff=1)
+GPU region-segmented:    0.000675 s  (95.17x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 4/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064553 s
+GPU naive:               0.000641 s  (100.75x, maxdiff=1)
+GPU shared:              0.000570 s  (113.35x, maxdiff=1)
+GPU region-segmented:    0.000637 s  (101.34x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 5/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064487 s
+GPU naive:               0.000641 s  (100.65x, maxdiff=1)
+GPU shared:              0.000570 s  (113.10x, maxdiff=1)
+GPU region-segmented:    0.000638 s  (101.16x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 6/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064961 s
+GPU naive:               0.000644 s  (100.93x, maxdiff=1)
+GPU shared:              0.000580 s  (111.98x, maxdiff=1)
+GPU region-segmented:    0.000648 s  (100.26x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 7/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064774 s
+GPU naive:               0.000639 s  (101.29x, maxdiff=1)
+GPU shared:              0.000574 s  (112.83x, maxdiff=1)
+GPU region-segmented:    0.000638 s  (101.59x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 8/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064240 s
+GPU naive:               0.000677 s  (94.83x, maxdiff=1)
+GPU shared:              0.000606 s  (106.08x, maxdiff=1)
+GPU region-segmented:    0.000690 s  (93.09x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 9/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064428 s
+GPU naive:               0.000640 s  (100.67x, maxdiff=1)
+GPU shared:              0.000570 s  (112.95x, maxdiff=1)
+GPU region-segmented:    0.000637 s  (101.10x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 4 gaussian 1024x1024 - run 10/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.064590 s
+GPU naive:               0.000640 s  (100.95x, maxdiff=1)
+GPU shared:              0.000570 s  (113.32x, maxdiff=1)
+GPU region-segmented:    0.000637 s  (101.37x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 1/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.025260 s
+GPU naive:               0.000378 s  (66.91x, maxdiff=0)
+GPU shared:              0.000359 s  (70.40x, maxdiff=0)
+GPU region-segmented:    0.000358 s  (70.52x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 2/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.025418 s
+GPU naive:               0.000358 s  (70.94x, maxdiff=0)
+GPU shared:              0.000352 s  (72.29x, maxdiff=0)
+GPU region-segmented:    0.000352 s  (72.29x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 3/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.025009 s
+GPU naive:               0.000394 s  (63.47x, maxdiff=0)
+GPU shared:              0.000383 s  (65.26x, maxdiff=0)
+GPU region-segmented:    0.000370 s  (67.61x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 4/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024949 s
+GPU naive:               0.000359 s  (69.46x, maxdiff=0)
+GPU shared:              0.000354 s  (70.42x, maxdiff=0)
+GPU region-segmented:    0.000353 s  (70.70x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 5/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024851 s
+GPU naive:               0.000359 s  (69.20x, maxdiff=0)
+GPU shared:              0.000352 s  (70.68x, maxdiff=0)
+GPU region-segmented:    0.000351 s  (70.72x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 6/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024985 s
+GPU naive:               0.000366 s  (68.21x, maxdiff=0)
+GPU shared:              0.000375 s  (66.68x, maxdiff=0)
+GPU region-segmented:    0.000371 s  (67.44x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 7/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.027073 s
+GPU naive:               0.000359 s  (75.50x, maxdiff=0)
+GPU shared:              0.000352 s  (76.91x, maxdiff=0)
+GPU region-segmented:    0.000351 s  (77.20x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 8/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.025343 s
+GPU naive:               0.000382 s  (66.29x, maxdiff=0)
+GPU shared:              0.000382 s  (66.41x, maxdiff=0)
+GPU region-segmented:    0.000375 s  (67.56x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 9/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024723 s
+GPU naive:               0.000359 s  (68.90x, maxdiff=0)
+GPU shared:              0.000351 s  (70.54x, maxdiff=0)
+GPU region-segmented:    0.000350 s  (70.60x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 5 sobel 1024x1024 - run 10/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.024790 s
+GPU naive:               0.000360 s  (68.84x, maxdiff=0)
+GPU shared:              0.000356 s  (69.67x, maxdiff=0)
+GPU region-segmented:    0.000355 s  (69.81x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 1/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023685 s
+GPU naive:               0.000334 s  (70.93x, maxdiff=0)
+GPU shared:              0.000325 s  (72.92x, maxdiff=0)
+GPU region-segmented:    0.000323 s  (73.33x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 2/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023555 s
+GPU naive:               0.000330 s  (71.44x, maxdiff=0)
+GPU shared:              0.000320 s  (73.59x, maxdiff=0)
+GPU region-segmented:    0.000322 s  (73.13x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 3/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023612 s
+GPU naive:               0.000330 s  (71.46x, maxdiff=0)
+GPU shared:              0.000318 s  (74.30x, maxdiff=0)
+GPU region-segmented:    0.000330 s  (71.49x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 4/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023577 s
+GPU naive:               0.000330 s  (71.40x, maxdiff=0)
+GPU shared:              0.000319 s  (73.88x, maxdiff=0)
+GPU region-segmented:    0.000322 s  (73.29x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 5/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023357 s
+GPU naive:               0.000331 s  (70.63x, maxdiff=0)
+GPU shared:              0.000319 s  (73.22x, maxdiff=0)
+GPU region-segmented:    0.000322 s  (72.49x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 6/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023099 s
+GPU naive:               0.000330 s  (70.06x, maxdiff=0)
+GPU shared:              0.000323 s  (71.43x, maxdiff=0)
+GPU region-segmented:    0.000321 s  (71.98x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 7/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023746 s
+GPU naive:               0.000330 s  (71.94x, maxdiff=0)
+GPU shared:              0.000319 s  (74.37x, maxdiff=0)
+GPU region-segmented:    0.000324 s  (73.20x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 8/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.026021 s
+GPU naive:               0.000330 s  (78.90x, maxdiff=0)
+GPU shared:              0.000319 s  (81.50x, maxdiff=0)
+GPU region-segmented:    0.000323 s  (80.54x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 9/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023058 s
+GPU naive:               0.000330 s  (69.87x, maxdiff=0)
+GPU shared:              0.000320 s  (72.13x, maxdiff=0)
+GPU region-segmented:    0.000322 s  (71.59x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 6 laplacian 1024x1024 - run 10/10 
+------------------------------------------------------------ 
+Image 1024x1024, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.023627 s
+GPU naive:               0.000329 s  (71.73x, maxdiff=0)
+GPU shared:              0.000320 s  (73.79x, maxdiff=0)
+GPU region-segmented:    0.000333 s  (71.02x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 1/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.268408 s
+GPU naive:               0.002387 s  (112.45x, maxdiff=1)
+GPU shared:              0.002198 s  (122.09x, maxdiff=1)
+GPU region-segmented:    0.002191 s  (122.48x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 2/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.263069 s
+GPU naive:               0.002390 s  (110.08x, maxdiff=1)
+GPU shared:              0.002234 s  (117.74x, maxdiff=1)
+GPU region-segmented:    0.002222 s  (118.41x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 3/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.257549 s
+GPU naive:               0.002385 s  (107.97x, maxdiff=1)
+GPU shared:              0.002203 s  (116.91x, maxdiff=1)
+GPU region-segmented:    0.002182 s  (118.04x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 4/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.270880 s
+GPU naive:               0.002387 s  (113.49x, maxdiff=1)
+GPU shared:              0.002214 s  (122.38x, maxdiff=1)
+GPU region-segmented:    0.002198 s  (123.22x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 5/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.256617 s
+GPU naive:               0.002415 s  (106.27x, maxdiff=1)
+GPU shared:              0.002236 s  (114.77x, maxdiff=1)
+GPU region-segmented:    0.002220 s  (115.57x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 6/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.254771 s
+GPU naive:               0.002385 s  (106.80x, maxdiff=1)
+GPU shared:              0.002203 s  (115.63x, maxdiff=1)
+GPU region-segmented:    0.002193 s  (116.16x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 7/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.259801 s
+GPU naive:               0.002425 s  (107.13x, maxdiff=1)
+GPU shared:              0.002233 s  (116.33x, maxdiff=1)
+GPU region-segmented:    0.002219 s  (117.10x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 8/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.256748 s
+GPU naive:               0.002386 s  (107.60x, maxdiff=1)
+GPU shared:              0.002200 s  (116.70x, maxdiff=1)
+GPU region-segmented:    0.002182 s  (117.69x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 9/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.269319 s
+GPU naive:               0.002386 s  (112.88x, maxdiff=1)
+GPU shared:              0.002200 s  (122.41x, maxdiff=1)
+GPU region-segmented:    0.002221 s  (121.24x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 7 gaussian 2048x2048 - run 10/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=gaussian, radius=2 (mask 5x5)
+CPU:                     0.275292 s
+GPU naive:               0.002388 s  (115.29x, maxdiff=1)
+GPU shared:              0.002198 s  (125.22x, maxdiff=1)
+GPU region-segmented:    0.002183 s  (126.13x, maxdiff=1)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 1/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.096935 s
+GPU naive:               0.001231 s  (78.76x, maxdiff=0)
+GPU shared:              0.001219 s  (79.50x, maxdiff=0)
+GPU region-segmented:    0.001127 s  (86.04x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 2/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.096584 s
+GPU naive:               0.001205 s  (80.15x, maxdiff=0)
+GPU shared:              0.001215 s  (79.52x, maxdiff=0)
+GPU region-segmented:    0.001123 s  (86.00x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 3/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.091839 s
+GPU naive:               0.001192 s  (77.08x, maxdiff=0)
+GPU shared:              0.001198 s  (76.63x, maxdiff=0)
+GPU region-segmented:    0.001138 s  (80.67x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 4/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.094814 s
+GPU naive:               0.001192 s  (79.54x, maxdiff=0)
+GPU shared:              0.001200 s  (78.99x, maxdiff=0)
+GPU region-segmented:    0.001121 s  (84.61x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 5/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.095882 s
+GPU naive:               0.001197 s  (80.10x, maxdiff=0)
+GPU shared:              0.001211 s  (79.16x, maxdiff=0)
+GPU region-segmented:    0.001148 s  (83.50x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 6/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.096528 s
+GPU naive:               0.001193 s  (80.93x, maxdiff=0)
+GPU shared:              0.001199 s  (80.53x, maxdiff=0)
+GPU region-segmented:    0.001121 s  (86.08x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 7/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.091482 s
+GPU naive:               0.001199 s  (76.32x, maxdiff=0)
+GPU shared:              0.001203 s  (76.03x, maxdiff=0)
+GPU region-segmented:    0.001124 s  (81.42x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 8/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.094505 s
+GPU naive:               0.001195 s  (79.10x, maxdiff=0)
+GPU shared:              0.001223 s  (77.30x, maxdiff=0)
+GPU region-segmented:    0.001136 s  (83.22x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 9/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.096991 s
+GPU naive:               0.001196 s  (81.12x, maxdiff=0)
+GPU shared:              0.001199 s  (80.87x, maxdiff=0)
+GPU region-segmented:    0.001126 s  (86.17x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 8 laplacian 2048x2048 - run 10/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=laplacian, radius=1 (mask 3x3)
+CPU:                     0.096484 s
+GPU naive:               0.001192 s  (80.98x, maxdiff=0)
+GPU shared:              0.001201 s  (80.34x, maxdiff=0)
+GPU region-segmented:    0.001129 s  (85.44x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 1/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.099341 s
+GPU naive:               0.001307 s  (76.03x, maxdiff=0)
+GPU shared:              0.001359 s  (73.08x, maxdiff=0)
+GPU region-segmented:    0.001297 s  (76.58x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 2/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.102441 s
+GPU naive:               0.001306 s  (78.44x, maxdiff=0)
+GPU shared:              0.001330 s  (77.05x, maxdiff=0)
+GPU region-segmented:    0.001241 s  (82.55x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 3/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.104792 s
+GPU naive:               0.001305 s  (80.28x, maxdiff=0)
+GPU shared:              0.001324 s  (79.17x, maxdiff=0)
+GPU region-segmented:    0.001245 s  (84.16x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 4/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.098004 s
+GPU naive:               0.001344 s  (72.92x, maxdiff=0)
+GPU shared:              0.001358 s  (72.16x, maxdiff=0)
+GPU region-segmented:    0.001253 s  (78.22x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 5/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.098943 s
+GPU naive:               0.001306 s  (75.78x, maxdiff=0)
+GPU shared:              0.001326 s  (74.61x, maxdiff=0)
+GPU region-segmented:    0.001239 s  (79.84x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 6/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.106761 s
+GPU naive:               0.001317 s  (81.06x, maxdiff=0)
+GPU shared:              0.001341 s  (79.60x, maxdiff=0)
+GPU region-segmented:    0.001265 s  (84.42x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 7/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.117057 s
+GPU naive:               0.001308 s  (89.53x, maxdiff=0)
+GPU shared:              0.001326 s  (88.29x, maxdiff=0)
+GPU region-segmented:    0.001237 s  (94.62x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 8/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.100336 s
+GPU naive:               0.001307 s  (76.77x, maxdiff=0)
+GPU shared:              0.001328 s  (75.55x, maxdiff=0)
+GPU region-segmented:    0.001243 s  (80.71x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 9/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.102400 s
+GPU naive:               0.001305 s  (78.45x, maxdiff=0)
+GPU shared:              0.001325 s  (77.27x, maxdiff=0)
+GPU region-segmented:    0.001240 s  (82.59x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
+------------------------------------------------------------ 
+TEST 9 sobel 2048x2048 - run 10/10 
+------------------------------------------------------------ 
+Image 2048x2048, filter=sobel, radius=1 (mask 3x3)
+CPU:                     0.101436 s
+GPU naive:               0.001308 s  (77.57x, maxdiff=0)
+GPU shared:              0.001337 s  (75.86x, maxdiff=0)
+GPU region-segmented:    0.001241 s  (81.72x, maxdiff=0)
+GPU naive vs GPU segmented: maxdiff=0
