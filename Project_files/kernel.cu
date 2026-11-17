@@ -1,5 +1,25 @@
-﻿/* ============================================================================
- * Filter types (selected at runtime, second command-line argument):
+/* ============================================================================
+ * kernel.cu -- GPU-accelerated image filtering with CUDA
+ *
+ * Author : Fabio Colombo, Computer Engineering, University of Pavia
+ * Course : Advanced Computer Architectures (A.Y. 2025/2026)
+ *
+ * Recap: 2D convolution filters (Gaussian blur, Laplacian, Sobel) applied to
+ * 8-bit grayscale binary PGM (P5) images, implemented in four ways and
+ * compared against each other:
+ *   1) applyFilterCPU               -> sequential CPU reference
+ *   2) applyFilterGPU_naive         -> one thread per pixel, global memory only
+ *   3) applyFilterGPU_shared        -> shared-memory tiling with halo
+ *   4) applyFilterGPU_core/_border  -> region-segmented (core + border split,
+ *                                      idea from M. S. Chauhan, BEING 2018)
+ * Each run times every version, reports its speed-up over the CPU, and checks
+ * correctness pixel by pixel (maxdiff against the CPU output).
+ *
+ * Usage: <exe> input.pgm <gaussian|laplacian|sobel> out_cpu.pgm out_naive.pgm out_shared.pgm out_seg.pgm
+ * ============================================================================ */
+
+/* ============================================================================
+ * Filter types (selected at runtime):
  *   gaussian   -> classic blur, mask size = 2*RADIUS+1 (RADIUS is compile-time,
  *                 default 2; -DRADIUS=N to change it)
  *   laplacian  -> fixed 3x3 edge-detection kernel (4-connected), output is
@@ -256,13 +276,6 @@ __global__ void applyFilterGPU_shared(unsigned char* in, unsigned char* out,
        part of the tile is touched -- always safe since radius <= RADIUS. */
     __shared__ unsigned char tile[TILE_DIM + 2 * RADIUS][TILE_DIM + 2 * RADIUS];
 
-    /* blockIdx.x/.y are unsigned: cast to int here, before any subtraction
-       below, otherwise "blockIdx.x * TILE_DIM + dx - radius" is evaluated
-       as UNSIGNED arithmetic and wraps around to a huge positive number
-       for the first block/row/column instead of going negative -- which
-       then survives max(..., 0) and gets clamped to width-1/height-1 by
-       min(), i.e. the top/left border reads pixels from the opposite edge
-       of the image instead of replicating the near edge. */
     int bx = blockIdx.x, by = blockIdx.y;
     int ix = blockDim.x * bx + threadIdx.x;
     int iy = blockDim.y * by + threadIdx.y;
@@ -389,8 +402,7 @@ int main(int argc, char** argv) {
     }
 
     FilterType filterType = parseFilterType(argv[2]);
-    /* gaussian uses the compile-time RADIUS (so -DRADIUS=N still works for
-       it); laplacian/sobel are fixed 3x3 kernels, effective radius = 1.
+    /* gaussian uses the compile-time RADIUS; laplacian/sobel are fixed 3x3 kernels, effective radius = 1.
        This is always <= RADIUS (default 2), so the shared-memory tile
        (sized off RADIUS) is never overrun. */
     int radius = (filterType == FILTER_GAUSSIAN) ? RADIUS : 1;
