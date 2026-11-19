@@ -4,17 +4,8 @@ setlocal
 rem ============================================================
 rem  run_filter.bat
 rem
-rem
-rem
-rem  Metti questo file .bat in:
-rem    C:\Users\Fabio Colombo\Desktop\ACA\CudaRuntime2\
-rem  (la cartella della soluzione, quella che contiene anche x64\Release\)
-rem
-rem  Uso, da dentro quella cartella:
-rem      run_filter.bat immagine.png [gaussian|laplacian|sobel] [larghezza altezza]
-rem
 rem  Il filtro e' facoltativo (default: gaussian). Il resize e' facoltativo
-rem  e va sempre DOPO il filtro, se lo specifichi.
+rem  e va sempre DOPO il filtro, se lo si vuole specificare.
 rem
 rem  Esempi:
 rem      run_filter.bat foto.png                       (gaussian, risoluzione originale)
