@@ -1,7 +1,3 @@
-/* Va messo PRIMA di qualunque #include: disattiva gli errori C4996 di
-   Visual Studio su fopen/fscanf/sprintf ("unsafe", vuole le varianti _s).
-   Serve sia per il codice qui sotto sia per stb_image_write.h, che usa
-   sprintf() internamente. */
 #define _CRT_SECURE_NO_WARNINGS
 
 /* ============================================================
@@ -9,7 +5,7 @@
  *
  * Piccolo tool a riga di comando per convertire PNG <-> PGM (P5, 8 bit,
  * scala di grigi), da compilare come progetto C++ separato in Visual
- * Studio -- niente Python, niente altre dipendenze a runtime.
+ * Studio.
  *
  * Usa tre header-only library pubblico dominio (nothings/stb):
  *   stb_image.h          -> decodifica PNG (e altri formati) in memoria
@@ -23,12 +19,7 @@
  *
  * La lettura/scrittura del PGM invece non usa nessuna libreria: e'
  * lo stesso identico formato (e quasi lo stesso codice) di
- * readPGM()/writePGM() in image_filter.cu.
- *
- * Build (riga di comando, es. "Developer Command Prompt for VS"):
- *   cl /O2 png_pgm_convert.cpp /Fe:png_pgm_convert.exe
- * (oppure: crealo come progetto Console App in Visual Studio e aggiungi
- * questo file + i tre header nella stessa cartella)
+ * readPGM()/writePGM() in kernel.cu.
  *
  * Uso:
  *   png_pgm_convert.exe to_pgm input.png output.pgm [larghezza altezza]
@@ -46,7 +37,7 @@
 #include <cstdlib>
 #include <cstring>
 
-/* ---- stesso formato di writePGM() in image_filter.cu ---- */
+/* ---- stesso formato di writePGM() in kernel.cu ---- */
 static void write_pgm(const char* filename, unsigned char* data, int width, int height) {
     FILE* f = fopen(filename, "wb");
     if (!f) { fprintf(stderr, "Impossibile scrivere %s\n", filename); exit(1); }
@@ -55,7 +46,7 @@ static void write_pgm(const char* filename, unsigned char* data, int width, int 
     fclose(f);
 }
 
-/* ---- stesso formato di readPGM() in image_filter.cu ---- */
+/* ---- stesso formato di readPGM() in kernel.cu ---- */
 static unsigned char* read_pgm(const char* filename, int* width, int* height) {
     FILE* f = fopen(filename, "rb");
     if (!f) { fprintf(stderr, "Impossibile aprire %s\n", filename); exit(1); }
@@ -88,7 +79,7 @@ static unsigned char* read_pgm(const char* filename, int* width, int* height) {
 }
 
 /* target_w/target_h a 0 = nessun ridimensionamento, mantiene la risoluzione
-   originale della PNG (il caso normale: image_filter.cu legge width/height
+   originale della PNG (il caso normale: kernel.cu legge width/height
    dall'header del PGM e si adatta da solo a qualunque dimensione). */
 static void to_pgm(const char* png_path, const char* pgm_path, int target_w, int target_h) {
     int width, height, channels_in_file;
